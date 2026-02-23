@@ -21,7 +21,7 @@ En este reto deberás desarrollar una página de contacto utilizando HTML y CSS.
 
 ## 🔗 Enlace al proyecto
 Repositorio en GitHub: https://github.com/atarisama/ContactPage-ITA  
-Deploy: 
+Deploy: https://atarisama.github.io/ContactPage-ITA/ 
 ---
 
 ## 📝 Reflexión
